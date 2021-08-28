@@ -2,4 +2,4 @@
 ## Bienvenido a la wiki 
 
 ### instalacion 
-install: [intall](intall)
+install: [install](install)
